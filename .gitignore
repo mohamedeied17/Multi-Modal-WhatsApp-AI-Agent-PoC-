@@ -1,0 +1,12 @@
+
+.env
+.env.*
+!.env.example
+
+node_modules/
+.n8n/
+postgres_data/
+redis_data/
+
+*.log
+.DS_Store

@@ -34,6 +34,27 @@ By architecting this solution with **Evolution API**, the system achieves two cr
 ## 🛠️ How to Deploy (Local Environment)
 
 1. Clone this repository.
-2. Spin up the infrastructure using Docker Compose:
+
+2. Create your environment configuration file:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+3. Open the `.env` file and configure your environment variables.
+
+   Replace all placeholder values with your own credentials and secure passwords.
+
+   Never commit your actual `.env` file to GitHub.
+
+4. Start the infrastructure:
+
    ```bash
    docker compose up -d
+   ```
+
+5. Check running containers:
+
+   ```bash
+   docker compose ps
+   ```

@@ -71,3 +71,13 @@ This project uses Cloudflare Tunnel to expose the locally hosted n8n webhook end
    ```bash
    docker compose ps
    ```
+## 📥 Import the n8n Workflow
+
+1. Open your local n8n instance.
+2. Navigate to the Workflows section.
+3. Select **Import from File**.
+4. Choose `Multi_Modal_AI_Agent.json` from the cloned repository.
+5. Configure the required credentials and integrations, including Google Calendar, Gmail, and AI model access.
+6. Verify the webhook configuration and activate the workflow.
+
+**Note:** Credentials are not included in the exported workflow. Configure your own credentials before running it.

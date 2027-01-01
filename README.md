@@ -100,3 +100,7 @@ This project uses Cloudflare Tunnel to expose the locally hosted n8n webhook end
 **4. Workflow execution fails**
 - Open the Executions section in n8n.
 - Review the execution error details and check the relevant node configuration.
+
+## 📸 Workflow Preview
+
+![WhatsApp AI Agent Workflow](screenshots/workflow-overview.png)

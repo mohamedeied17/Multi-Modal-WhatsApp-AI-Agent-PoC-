@@ -81,3 +81,22 @@ This project uses Cloudflare Tunnel to expose the locally hosted n8n webhook end
 6. Verify the webhook configuration and activate the workflow.
 
 **Note:** Credentials are not included in the exported workflow. Configure your own credentials before running it.
+
+## 🐛 Troubleshooting
+
+**1. Containers are not starting**
+- Run `docker compose ps` to check container status.
+- Check logs using `docker compose logs`.
+
+**2. n8n Webhook is not receiving WhatsApp events**
+- Verify that the Cloudflare Tunnel is running.
+- Check the webhook URL configured in Evolution API.
+- Make sure the n8n workflow is active.
+
+**3. Google integrations are not working**
+- Verify that the required Google credentials are configured in n8n.
+- Check that the connected Google account has the necessary permissions.
+
+**4. Workflow execution fails**
+- Open the Executions section in n8n.
+- Review the execution error details and check the relevant node configuration.
